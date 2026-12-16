@@ -1,0 +1,14 @@
+{
+  "careerSiteUrls": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+  ],
+  "titleKeywords": [
+    "engineer"
+  ],
+  "postedWithinDays": 14,
+  "includeDescription": false,
+  "maxJobsPerSite": 100,
+  "maxResults": 100,
+  "onlyNew": true,
+  "stateName": "nvidia-watch"
+}
